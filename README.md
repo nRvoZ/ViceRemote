@@ -93,7 +93,7 @@ ViceRemote checks this page when it starts (*Application* page, *Mise à jour*).
 it downloads it, checks its SHA-256 fingerprint, then closes, installs and restarts. Your settings and
 PlayStation Network sign-in are kept: they live in `%APPDATA%\ViceRemote`, not in the app's folder.
 
-Versions older than 0.2.0 have no updater: install 0.2.0 by hand once.
+Versions older than 0.2.0 have no updater: install 0.3.0 by hand once.
 
 ## 💡 Tips
 
